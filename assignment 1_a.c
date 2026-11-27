@@ -1,9 +1,9 @@
 #include <stdio.h>
 /*
- *snipet A
- * Changes Made:
- * 1. Added missing semicolon (;) after int age
- * 2. Added '&' before age in scanf("%d", &age)
+ snipet A
+ Changes Made:
+ 1. Added missing semicolon (;) after int age
+ 2. Added '&' before age in scanf("%d", &age)
  */
 
 
