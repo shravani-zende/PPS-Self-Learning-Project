@@ -1,6 +1,6 @@
 #include <stdio.h>
 /*
- snipet A
+ snipet A :syntax error debugging 
  Changes Made:
  1. Added missing semicolon (;) after int age
  2. Added '&' before age in scanf("%d", &age)
