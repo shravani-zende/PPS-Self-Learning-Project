@@ -1,6 +1,6 @@
-# PPS-Self-Learning-Project
-💻Programming Through Problem Solving -Self Learning Module
- # 💻 Programming Through Problem Solving - Self Learning Module
+
+#💻Programming Through Problem Solving -Self Learning Module
+ 
 
 Welcome to my repository for the **Programming Through Problem Solving (PPS)** coursework! This repository contains C programs covering file handling, AI-assisted debugging, and version control workflows.
 
