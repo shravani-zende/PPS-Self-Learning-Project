@@ -14,7 +14,7 @@ Welcome to my repository for the **Programming Through Problem Solving (PPS)** c
 
 ## 📁 Repository Structure
 * `assignment1_a.c` - Syntax error fix (missing `;` and `&`)
-* `assignment1_b.c` - Logical error fix (`=` vs `==`)
+* `assignment1_b.c` - Logical error fix (`=` vs `>=`)
 * `assignment1_c.c` - Infinite loop fix (`count++` -> `count--`)
 * `assignment2.c` - Basic File I/O (Write & Read)
 * `assignment3.c` - Multiple Student Records Handling via Loops
