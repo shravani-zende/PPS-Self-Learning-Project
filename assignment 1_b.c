@@ -1,6 +1,6 @@
 #include <stdio.h>
 /*
- snipet B
+ snipet B :logical error debugging 
  Changes Made:
  1. Replaced '=' (assignment operator) with '>=' (comparison operator) in the if condition
  2. Prevents overwriting marks = 35 with 40 so pass/fail logic works properly
